@@ -32,11 +32,13 @@ Restart DSH. The log should show `[mobile-bridge] gateway listening {"origins":[
 
 ## Pair a phone
 
-1. Click **スマホを接続** ("Connect phone") at the bottom of the DSH sidebar.
-2. In the app, tap **QR を読み取る** ("Scan QR") and scan the code. If you do not have a camera, use **リンクをコピー** ("Copy link") and paste the link into the app.
-3. The code is single-use and expires after 5 minutes. Click **新しい QR** ("New QR") to generate another.
+1. Click **Connect phone** at the bottom of the DSH sidebar.
+2. In the app, tap **Scan QR** and scan the code. If you do not have a camera, use **Copy link** and paste the link into the app with **Paste link**.
+3. The code is single-use and expires after 5 minutes. Click **New QR** to generate another.
 
-The panel also lists paired phones and lets you remove them. Removing a phone revokes its access immediately. The panel is currently available only in Japanese.
+The panel also lists paired phones and lets you remove them. Removing a phone revokes its access immediately.
+
+The plugin's own screens (this panel, the phone's floating buttons, the workspace folder chooser, "Save to phone") follow the language picked in DSH (Settings → General) and switch with it: Japanese, English, Simplified Chinese and Russian. Other DSH languages show English. The Android app has its own language setting (Settings → App → Language) and follows the phone's language until one is picked.
 
 On the phone, the DSH sidebar is hidden so the conversation gets the full width. The round button at the top left opens it over the conversation; picking a session, a panel (plugins, automations), a search result, a workspace's "new session", or an account-menu item (settings, …), or tapping outside, closes it (controls used inside the sidebar, such as search or view options, keep it open). It reopens where you left the list, including the sessions shown with "さらに…件のセッションを表示" ("Show … more sessions"). Long-press a session and lift your finger to open its menu (pin, rename, fork, archive, copy session ID); this works even when a long title hides the row's buttons. Long-press and drag still reorders sessions as before. A closed project shows the most urgent state among its sessions with the same marks the sessions use (amber dot = waiting for an approval, review or answer, then spinner = running, then green dot = finished and not yet viewed). In DSH's "workspace tree" grouping this includes the projects nested inside it. Desktop-only buttons are hidden.
 
